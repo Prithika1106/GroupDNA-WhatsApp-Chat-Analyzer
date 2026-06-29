@@ -117,3 +117,10 @@ Examples:
 ---
 
 ## 📂 Project Structure
+GroupDNA-WhatsApp-Chat-Analyzer/
+
+│
+├── Minor_project1.ipynb
+├── hostel_bois.txt
+├── README.md
+└── requirements.txt
